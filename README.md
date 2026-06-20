@@ -13,3 +13,5 @@ This project focuses on analyzing market entry strategies for **ABG Motors**. Th
 
 ## Author
 **Potnuru Teja**
+
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNGRmMjM4YmMzZTZmN2YxODQ2ZTk1MjBiZWMzOTAyNGY2YjQxOTAxMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l0HlNaQ6gWfllcjDO/giphy.gif" width="400"/>
